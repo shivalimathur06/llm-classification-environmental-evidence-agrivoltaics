@@ -80,6 +80,8 @@ Research approaches
 
 ![Research approaches](figures/research_approaches.png)
 
+![Case-level analysis of classification disagreements](figures/disagreement_case_analysis_redesigned.png)
+
 ## Limitations
 
 - Only 39 purposively selected abstracts were evaluated; the results may not generalise to other samples, topics or prompts.
