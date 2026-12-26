@@ -23,7 +23,7 @@ All five disagreements involved Claude assigning `unclear` where the original hu
 
 These results represent agreement within a small, purposively selected pilot sample. They are not a general accuracy estimate or evidence of validated LLM performance. The original human labels are working annotations, not an independently verified gold standard.
 
-A separate provisional review of the five disagreements yielded **36/39 agreement (92.3%)** against the reviewed reference labels, with a Cohen's kappa of **0.894**. This secondary figure is post-review and must not be treated as independent validation or substituted for the primary result.
+A separate provisional review examined the five initial disagreement cases individually. Three cases were provisionally reclassified to align with the original human reference labels, while two remained unchanged. Following this review, agreement increased from 34/39 (87.2%) to 36/39 (92.3%), with Cohen's kappa increasing from 0.820 to 0.894. This secondary result is reported separately and does not constitute independent validation; it should not be interpreted as a revised estimate of the LLM's initial classification performance.
 
 ## Annotation provenance
 
